@@ -1,0 +1,116 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRAG AND DROP</title>
+    <meta name="keywords" content="HTML , CSS , TailwindCss and JavaScript">
+    <meta name="description" content="Example how to do drag and drop using TailwindCSS and JavaScript">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="icon" href="./images/logo url.png">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <section class="big-container bg-[url('https://wallpapercave.com/wp/wp6565074.jpg')] bg-no-repeat bg-cover w-full h-screen">
+        <article class=" relative ml-20">
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-20 bg-[rgba(72,234,47,0.3)] backdrop-blur-sm cursor-pointer border-[#36e04d] select-none
+                         p-3 ml-10 rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(35,188,56,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user1.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Alexander Pierce</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(35,188,56,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a Youtuber. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-64 bg-[rgba(240,169,69,0.3)] backdrop-blur-sm cursor-pointer border-[#eaa44e] select-none
+                         p-3 ml-10 rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(242,157,54,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user8.png" alt="user">
+                        <span class=" font-semibold text-white uppercase">Sebastian Ward</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(238,138,32,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a Hacker. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-[430px] bg-[rgba(69,240,172,0.3)] backdrop-blur-sm cursor-pointer border-[#21d4b6] select-none
+                         p-3 ml-10 rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(35,188,139,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user7.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Jonathan Reid</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(20,210,147,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a UXUI. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-20 bg-[rgba(223,69,240,0.3)] backdrop-blur-sm cursor-pointer border-[#d027ea] select-none
+                         p-3 ml-[450px] rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(196,45,238,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user6.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Frederick Vaughn</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(189,36,241,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a designer. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-64 bg-[rgba(37,167,206,0.3)] backdrop-blur-sm cursor-pointer border-[#30c0ec] select-none
+                         p-3 ml-[450px] rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(35,155,188,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user5.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Maximilian Drake</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(6,145,205,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a developer. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-[430px] bg-[rgba(238,66,140,0.3)] backdrop-blur-sm cursor-pointer border-[#f24643] select-none
+                         p-3 ml-[450px] rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(200,37,29,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user4.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Nathaniel Brooks</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(163,33,31,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a MMO. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-20 bg-[rgba(230,245,20,0.3)] backdrop-blur-sm cursor-pointer border-[#c8d32f] select-none
+                         p-3 ml-[850px] rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(175,188,35,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user3.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Benjamin Carter</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(183,188,35,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a doctor. I believe that all people are important.</p>
+            </div>
+            <div class="box absolute w-[300px] pl-6 border-[2px] mt-[430px] bg-[rgba(69,77,240,0.3)] backdrop-blur-sm cursor-pointer border-[#5c5ff1] select-none
+                         p-3 ml-[850px] rounded-md before:absolute before:content-[''] before:w-[5px] before:left-2 before:rounded-full before:top-2 before:bottom-2 before:bg-[rgba(77,62,242,0.5)]">
+                <div class=" flex justify-between items-center">
+                    <div class=" flex items-center gap-2">
+                        <img class="w-[45px] h-[45px] rounded-full border-[2px] border-yellow-50" src="./images/user2.jpg" alt="user">
+                        <span class=" font-semibold text-white uppercase">Leonardo Wells</span>
+                    </div>
+                    <ion-icon class=" text-xl text-white font-bold" name="chatbox-ellipses-outline"></ion-icon>
+                </div>
+                <div class="w-full h-[1px] bg-[rgba(50,53,231,0.5)] rounded-full mt-2"></div>
+                <p class="text-yellow-100 text-sm mt-2">I am a teacher. I believe that all people are important.</p>
+            </div>
+        </article>
+    </section>
+</body>
+<script src="./script.js"></script>
+</html>
